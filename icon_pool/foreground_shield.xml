@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,4L8,26v26c0,28.8 17.8,55.6 46,64c28.2,-8.4 46,-35.2 46,-64V26L54,4z" />
+    <!-- Inner shield accent -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,16L20,32v20c0,22.4 13.6,43.2 34,50c20.4,-6.8 34,-27.6 34,-50V32L54,16z" />
+</vector>

@@ -1,0 +1,185 @@
+<resources>
+    <string name="app_name">Femboy Root Detector</string>
+    <string name="status_clean">CLEAN</string>
+    <string name="status_clean_no_warn_mode">CLEAN (NO WARN MODE)</string>
+    <string name="status_rooted">ROOTED</string>
+    <string name="status_warning">WARNING</string>
+    <string name="scan_duration_format">%.3fs</string>
+
+    <!-- Settings Sections -->
+    <string name="settings_title">Settings</string>
+    <string name="appearance_section">APPEARANCE</string>
+    <string name="language_section">LANGUAGE</string>
+    <string name="detection_section">DETECTION ENGINE</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_system">System</string>
+
+    <string name="custom_rom_title">Custom ROM detection</string>
+    <string name="custom_rom_desc">Detect LineageOS, crDroid and other third-party firmware.</string>
+    <string name="crl_checks_title">CRL checks</string>
+    <string name="crl_checks_desc">Check keybox against Google CRL (requires internet).</string>
+    <string name="ignore_warn_title">Ignore WARN detections</string>
+    <string name="ignore_warn_desc">Do not count warning results in the final verdict.</string>
+    <string name="hide_passed_title">Hide Passed</string>
+    <string name="hide_passed_desc">Hide PASS items from results when failures are present.</string>
+    <string name="dynamic_color_title">Dynamic Color</string>
+    <string name="dynamic_color_desc">Use system dynamic colors for success status and progress indicators instead of the default green.</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_ru_desc_on">Russian language is active</string>
+    <string name="lang_ru_desc_off">Switch to Russian language</string>
+    <string name="beta_badge">BETA</string>
+
+    <!-- Main screen -->
+    <string name="ready_to_scan">Ready to scan</string>
+    <string name="checks_count">%d checks</string>
+    <string name="run_scan">Run Scan</string>
+    <string name="rescan">Rescan</string>
+    <string name="fail_count">%d fail</string>
+    <string name="warn_count">%d warn</string>
+    <string name="pass_count">%d pass</string>
+    <string name="copy">Copy</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="no_artifacts">No artifacts detected</string>
+    <string name="no_data">No data available</string>
+    <string name="detection_header">DETECTION</string>
+    <string name="version_format">Femboy Root Detector v1.0</string>
+    <string name="not_implemented_suffix">[NOT IMPLEMENTED]</string>
+
+    <!-- Export -->
+    <string name="save_report">Save Report</string>
+    <string name="report_saved">Report saved to %s</string>
+    <string name="save_failed">Failed to save report</string>
+    <string name="triple_tap_hint">Triple-tap to save report</string>
+
+    <!-- Mode Switcher -->
+    <string name="standard_mode">Standard Mode</string>
+    <string name="plugins_mode">Plugins</string>
+    <string name="plugins_coming_soon">Plugins</string>
+    <string name="plugins_coming_soon_desc">Tap the icon. We dare you.</string>
+    <string name="plugins_tap_count">Taps: %1$d/6</string>
+    <string-array name="plugins_excuses">
+        <item>Plugins were abandoned at the idea stage. The idea was: \"wouldn\'t it be cool if…\". It wasn\'t.</item>
+        <item>We wrote a roadmap. Then we used it as a coaster. The coffee was better than the roadmap.</item>
+        <item>The plugin API is 100% secure: it does not exist, so it cannot be exploited. You\'re welcome.</item>
+        <item>Each tap generates one imaginary plugin. They are all called \"coming soon\".</item>
+        <item>The developer opened Android Studio, whispered \"plugins\", felt a cold shiver and closed it.</item>
+        <item>Somewhere in a parallel universe this tab works. In this one it\'s just a cat and your hope.</item>
+    </string-array>
+    <string name="plugins_secret_title">Secret unlocked</string>
+    <string name="plugins_secret">Congratulations, you wasted six taps. The real plugin was the friends we made along the way. There will never be plugins. Have a nice day.</string>
+
+    <!-- Device Info -->
+    <string name="device_info">Device Info</string>
+    <string name="device_model">Device Model</string>
+    <string name="device_brand">Brand</string>
+    <string name="device_manufacturer">Manufacturer</string>
+    <string name="device_hardware">Hardware</string>
+    <string name="device_bootloader">Bootloader</string>
+    <string name="device_kernel">Kernel Version</string>
+    <string name="device_android">Android Version</string>
+    <string name="device_api_level">API Level</string>
+    <string name="device_abis">ABIs</string>
+    <string name="device_security_patch">Security Patch</string>
+    <string name="device_build_id">Build ID</string>
+    <string name="device_uptime">Uptime</string>
+    <string name="device_product">Product</string>
+    <string name="device_device">Device</string>
+    <string name="device_board">Board</string>
+    <string name="device_build_type">Build Type</string>
+    <string name="device_build_tags">Build Tags</string>
+    <string name="device_build_time">Build Time</string>
+    <string name="device_vendor_patch">Vendor Security Patch</string>
+    <string name="device_radio">Baseband / Radio</string>
+    <string name="device_soc">SoC</string>
+    <string name="device_fingerprint">Fingerprint</string>
+    <string name="device_verified_boot">Verified Boot</string>
+    <string name="device_first_api">First API Level</string>
+    <string name="device_locale">Locale</string>
+    <string name="device_timezone">Time Zone</string>
+    <string name="device_ram">RAM (used / total)</string>
+
+    <!-- Developer -->
+    <string name="developer_section">ABOUT / DEVELOPER</string>
+    <string name="app_version_label">App Version</string>
+    <string name="app_signature">App Signature (SHA-256)</string>
+    <string name="telegram_channel">Telegram Channel</string>
+    <string name="telegram_channel_desc">Follow updates, beta releases and community discussions</string>
+    <string name="github_source">Source Code (GitHub)</string>
+    <string name="github_source_desc">yobreehs/rotceted-yobmeF — forks, issues and questionable commits</string>
+    <string name="invert_icon_title">Invert Launcher Icon</string>
+    <string name="invert_icon_desc">Use black/white icon background for launcher. White works with Dynamic Color on Pixel devices.</string>
+    <string name="sha_copied">SHA-256 copied to clipboard</string>
+    <!-- Dialog -->
+    <string name="close">Close</string>
+
+
+
+    <!-- Detection Check Names -->
+    <string name="check_su_path">SU Binary in PATH</string>
+    <string name="check_bootloader">Bootloader State</string>
+    <string name="check_selinux">SELinux Dirty Policy</string>
+    <string name="check_dangerous_apps">Dangerous Apps</string>
+    <string name="check_build_tags">Build Tags &amp; ROM</string>
+    <string name="check_futile_hide">Futile Hide (ctime)</string>
+    <string name="check_lsposed">LSPosed Policy Leak</string>
+
+    <!-- Humorous Scan/Loading Tips -->
+    <string-array name="loading_tips">
+        <item>Checking for root access… Please don\'t feed the binary.</item>
+        <item>Inspecting SELinux policies… It looks pretty strict today.</item>
+        <item>Scanning system partitions. Remember: do not eat your phone during the process.</item>
+        <item>Looking for hidden backdoors… and also searching for where I left my car keys.</item>
+        <item>Analyzing keyboxes… Please hold your breath for maximum security.</item>
+        <item>Calculating the meaning of life… 42. Okay, back to scanning.</item>
+        <item>Checking for custom ROMs… LineageOS? crDroid? Your custom cooking recipe?</item>
+        <item>Sweeping away the virtual dust… Almost there!</item>
+        <item>Every femboy in the multiverse is watching this scan… no pressure.</item>
+        <item>Checking your bootloader… it\'s giving very unlocked energy.</item>
+        <item>Verifying keybox status… she\'s clean, she\'s certified, she\'s iconic.</item>
+        <item>Scanning for Magisk… he\'s not hiding, we promise.</item>
+        <item>Consulting the femboy council on your device\'s integrity…</item>
+        <item>Root access check in progress… stay cute either way.</item>
+        <item>Warming up the tinfoil hat… almost ready.</item>
+        <item>Asking the TEE nicely to prove it is real…</item>
+        <item>Looking for a femboy for you. Wait, wrong app. Scanning anyway.</item>
+        <item>Interrogating Zygisk under a warm lamp.</item>
+        <item>This scan is 100% adorable and 0% network. Promise.</item>
+        <item>Long scan? Just wait a bit more.</item>
+        <item>Asking DeepSeek to find Free Fire cheats on your device.</item>
+        <item>Bad ending, Mr. Freeman.</item>
+        <item>Flipping through the hidden app list… HMA, we spotted you.</item>
+        <item>Knocking on port 27042… Frida? Frida, is that you?</item>
+        <item>Sniffing for in-memory dex… packed, protected, still guilty.</item>
+        <item>Sweeping the property area for holes… resetprop left footprints.</item>
+        <item>Lagging? So sorry....</item>
+        <item>Checking if you actually read clause 11 of the EULA…</item>
+        <item>Poking libc prologues with a stick… Dobby, stop flinching.</item>
+        <item>Waiting for the Plugins tab to compile… just kidding, it never will.</item>
+    </string-array>
+    <string-array name="loading_tips_ru">
+        <item>Проверка root-доступа… Пожалуйста, не кормите бинарник.</item>
+        <item>Инспекция политик SELinux… Сегодня они выглядят довольно строгими.</item>
+        <item>Сканирование системных разделов. Помните: не ешьте телефон во время процесса.</item>
+        <item>Поиск скрытых бэкдоров… а также поиск ключей от машины.</item>
+        <item>Анализ keybox… Пожалуйста, задержите дыхание для максимальной безопасности.</item>
+        <item>Вычисление смысла жизни… 42. Отлично, возвращаемся к сканированию.</item>
+        <item>Проверка кастомных прошивок… LineageOS? crDroid? Ваш кулинарный рецепт?</item>
+        <item>Сметаем виртуальную пыль… Почти готово!</item>
+        <item>Разогреваем шапочку из фольги… почти готово.</item>
+        <item>Вежливо просим TEE доказать, что он настоящий…</item>
+        <item>Ищем для вас фембоя. Стоп, это из другой проги. Всё равно сканируем.</item>
+        <item>Допрашиваем Zygisk под тёплой лампой.</item>
+        <item>Это сканирование на 100% милое и на 0% сетевое. Обещаю.</item>
+        <item>Листаем список скрытых приложений… HMA, мы тебя засекли.</item>
+        <item>Стучимся в порт 27042… Фрида? Фрида, это ты?</item>
+        <item>Вынюхиваем dex в памяти… упакован, защищён, но всё равно виноват.</item>
+        <item>Выметаем property area в поисках дыр… resetprop наследил.</item>
+        <item>Лагает? Простите....</item>
+        <item>Проверяем, дочитали ли вы 11-й пункт EULA…</item>
+        <item>Тыкаем палочкой в прологи libc… Dobby, не дёргайся.</item>
+        <item>Ждём компиляции вкладки «Плагины»… шучу, её не будет.</item>
+    </string-array>
+</resources>

@@ -1,0 +1,32 @@
+# Signing and secrets
+release.keystore
+*.keystore
+*.jks
+*.pem
+*.pkcs8
+*.key
+local.properties
+gradle.properties.local
+
+# Gradle and build artifacts
+.gradle/
+build/
+app/build/
+.cxx/
+app/.cxx/
+.externalNativeBuild/
+compile_commands.json
+captures/
+.kotlin/
+
+# IDE and editor
+.idea/
+*.iml
+.*.kts_imports
+
+# OS and misc
+.DS_Store
+*.log
+*.apk
+*.aab
+*.bak

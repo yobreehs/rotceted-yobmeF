@@ -1,0 +1,157 @@
+<resources>
+    <string name="app_name">Femboy Root Detector</string>
+    <string name="status_clean">CLEAN</string>
+    <string name="status_clean_no_warn_mode">CLEAN (NO WARN MODE)</string>
+    <string name="status_rooted">ROOTED</string>
+    <string name="status_warning">WARNING</string>
+    <string name="scan_duration_format">%.3fs</string>
+
+    <!-- Settings Sections -->
+    <string name="settings_title">Настройки</string>
+    <string name="appearance_section">ОФОРМЛЕНИЕ</string>
+    <string name="language_section">ЯЗЫК</string>
+    <string name="detection_section">DETECTION ENGINE</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_system">Системная</string>
+
+    <string name="custom_rom_title">Детекция кастомных прошивок</string>
+    <string name="custom_rom_desc">Обнаруживать LineageOS, crDroid и другие сторонние прошивки.</string>
+    <string name="crl_checks_title">Проверка CRL</string>
+    <string name="crl_checks_desc">Проверять keybox через Google CRL (требуется интернет).</string>
+    <string name="ignore_warn_title">Игнорировать WARN-срабатывания</string>
+    <string name="ignore_warn_desc">Не учитывать предупреждения (WARN) в итоговом результате.</string>
+    <string name="hide_passed_title">Скрыть пройденные</string>
+    <string name="hide_passed_desc">Прятать PASS-пункты в результатах, если есть FAIL/WARN.</string>
+    <string name="dynamic_color_title">Динамический цвет</string>
+    <string name="dynamic_color_desc">Использовать системные динамические цвета Material 3 для статусов и индикаторов вместо стандартного зелёного.</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_ru_desc_on">Русский язык активен</string>
+    <string name="lang_ru_desc_off">Переключиться на русский язык</string>
+    <string name="beta_badge">BETA</string>
+
+    <!-- Main screen -->
+    <string name="ready_to_scan">Система готова к проверке</string>
+    <string name="checks_count">Запланировано %d тестов</string>
+    <string name="run_scan">Начать проверку</string>
+    <string name="rescan">Повторить проверку</string>
+    <string name="fail_count">%d FAIL</string>
+    <string name="warn_count">%d WARN</string>
+    <string name="pass_count">%d PASS</string>
+    <string name="copy">Копировать</string>
+    <string name="copied_to_clipboard">Текст скопирован в буфер обмена</string>
+    <string name="no_artifacts">Следов вмешательства не обнаружено</string>
+    <string name="no_data">Нет данных для отображения</string>
+    <string name="detection_header">ОБНАРУЖЕНИЕ</string>
+    <string name="version_format">Femboy Root Detector v1.0</string>
+    <string name="not_implemented_suffix">[NOT IMPLEMENTED]</string>
+
+    <!-- Export -->
+    <string name="save_report">Сохранить отчёт</string>
+    <string name="report_saved">Отчёт сохранён в %s</string>
+    <string name="save_failed">Не удалось сохранить отчёт</string>
+    <string name="triple_tap_hint">Тройное нажатие для сохранения отчёта</string>
+
+    <!-- Mode Switcher -->
+    <string name="standard_mode">Standard Mode</string>
+    <string name="plugins_mode">Плагины</string>
+    <string name="plugins_coming_soon">Плагины</string>
+    <string name="plugins_coming_soon_desc">Нажми на иконку. Слабо?</string>
+    <string name="plugins_tap_count">Нажатий: %1$d/6</string>
+    <string-array name="plugins_excuses">
+        <item>Плагины умерли на этапе идеи. Идея была: «а что если…». Не сработало.</item>
+        <item>Мы написали роадмап. Потом поставили на него кружку. Кофе оказался вкуснее.</item>
+        <item>API плагинов на 100% безопасен: его не существует, поэтому его нельзя взломать. Пожалуйста.</item>
+        <item>Каждое нажатие создаёт один воображаемый плагин. Все они называются «скоро».</item>
+        <item>Разработчик открыл Android Studio, прошептал «плагины», вздрогнул и закрыл её.</item>
+        <item>В параллельной вселенной эта вкладка работает. В этой — только кот и твоя надежда.</item>
+    </string-array>
+    <string name="plugins_secret_title">Секрет разблокирован</string>
+    <string name="plugins_secret">Поздравляем, ты потратил шесть нажатий. Настоящий плагин — друзья, которых мы встретили по пути. Плагинов не будет никогда. Хорошего дня.</string>
+
+    <!-- Device Info -->
+    <string name="device_info">Информация об устройстве</string>
+    <string name="device_model">Модель устройства</string>
+    <string name="device_brand">Бренд</string>
+    <string name="device_manufacturer">Производитель</string>
+    <string name="device_hardware">Аппаратная платформа</string>
+    <string name="device_bootloader">Загрузчик</string>
+    <string name="device_kernel">Версия ядра</string>
+    <string name="device_android">Версия Android</string>
+    <string name="device_api_level">API Level</string>
+    <string name="device_abis">ABIs</string>
+    <string name="device_security_patch">Патч безопасности</string>
+    <string name="device_build_id">Build ID</string>
+    <string name="device_uptime">Время работы</string>
+    <string name="device_product">Продукт</string>
+    <string name="device_device">Устройство</string>
+    <string name="device_board">Плата</string>
+    <string name="device_build_type">Тип сборки</string>
+    <string name="device_build_tags">Теги сборки</string>
+    <string name="device_build_time">Время сборки</string>
+    <string name="device_vendor_patch">Vendor security patch</string>
+    <string name="device_radio">Базовая станция / Radio</string>
+    <string name="device_soc">SoC</string>
+    <string name="device_fingerprint">Fingerprint</string>
+    <string name="device_verified_boot">Verified Boot</string>
+    <string name="device_first_api">First API Level</string>
+    <string name="device_locale">Локаль</string>
+    <string name="device_timezone">Часовой пояс</string>
+    <string name="device_ram">ОЗУ (занято / всего)</string>
+
+    <!-- Developer -->
+    <string name="developer_section">О РАЗРАБОТЧИКЕ</string>
+    <string name="app_version_label">Версия приложения</string>
+    <string name="app_signature">Подпись приложения (SHA-256)</string>
+    <string name="telegram_channel">Telegram-канал</string>
+    <string name="telegram_channel_desc">Новости, бета-релизы и обсуждения</string>
+    <string name="github_source">Исходный код (GitHub)</string>
+    <string name="github_source_desc">yobreehs/rotceted-yobmeF — форки, issue и сомнительные коммиты</string>
+    <string name="invert_icon_title">Инвертировать иконку приложения</string>
+    <string name="invert_icon_desc">Чёрный/белый фон иконки в лаунчере. Белый работает с Dynamic Color на устройствах Pixel.</string>
+    <string name="sha_copied">SHA-256 скопирован в буфер обмена</string>
+    <!-- Dialog -->
+    <string name="close">Закрыть</string>
+
+
+
+    <!-- Detection Check Names -->
+    <string name="check_su_path">SU в PATH</string>
+    <string name="check_bootloader">Состояние загрузчика</string>
+    <string name="check_selinux">Грязная политика SELinux</string>
+    <string name="check_dangerous_apps">Опасные приложения</string>
+    <string name="check_build_tags">Теги сборки и прошивка</string>
+    <string name="check_futile_hide">Futile Hide (ctime)</string>
+    <string name="check_lsposed">Утечка политики LSPosed</string>
+
+    <!-- Humorous Scan/Loading Tips -->
+    <string-array name="loading_tips_ru">
+        <item>Проверка root-доступа… Пожалуйста, не кормите бинарник.</item>
+        <item>Инспекция политик SELinux… Сегодня они выглядят довольно строгими.</item>
+        <item>Сканирование системных разделов. Помните: не ешьте телефон во время процесса.</item>
+        <item>Поиск скрытых бэкдоров… а также поиск ключей от машины.</item>
+        <item>Анализ keybox… Пожалуйста, задержите дыхание для максимальной безопасности.</item>
+        <item>Вычисление смысла жизни… 42. Отлично, возвращаемся к сканированию.</item>
+        <item>Проверка кастомных прошивок… LineageOS? crDroid? Ваш кулинарный рецепт?</item>
+        <item>Сметаем виртуальную пыль… Почти готово!</item>
+        <item>Все фембои во вселенной сейчас смотрят на этот скан… не переживай.</item>
+        <item>Проверяем бутлоадер… энергетика максимально разлоченная.</item>
+        <item>Проверка keybox… чистый, сертифицированный, культовый.</item>
+        <item>Ищем Magisk… он не прячется, честное слово.</item>
+        <item>Совет фембоев проверяет целостность твоего устройства…</item>
+        <item>Идёт проверка root-доступа… оставайся милым в любом случае.</item>
+        <item>Долгая загрузка? Подождите еще.</item>
+        <item>Просим deepseek найти на вашем устройстве читы для free fire.</item>
+        <item>Плохая концовка, господин Фримен.</item>
+        <item>Листаем список скрытых приложений… HMA, мы тебя засекли.</item>
+        <item>Стучимся в порт 27042… Фрида? Фрида, это ты?</item>
+        <item>Вынюхиваем dex в памяти… упакован, защищён, но всё равно виноват.</item>
+        <item>Выметаем property area в поисках дыр… resetprop наследил.</item>
+        <item>Лагает? Простите....</item>
+        <item>Проверяем, дочитали ли вы 11-й пункт EULA…</item>
+        <item>Тыкаем палочкой в прологи libc… Dobby, не дёргайся.</item>
+        <item>Ждём компиляции вкладки «Плагины»… шучу, её не будет.</item>
+    </string-array>
+</resources>
